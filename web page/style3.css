@@ -1,0 +1,287 @@
+/* ===========================
+   GOOGLE FONTS
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    color:white;
+    line-height:1.8;
+}
+
+/* Smooth Scroll */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===========================
+        MAIN CONTAINER
+=========================== */
+
+body{
+    max-width:1200px;
+    margin:auto;
+    padding:50px;
+}
+
+/* ===========================
+          MAIN TITLE
+=========================== */
+
+h1{
+    text-align:center;
+    font-size:55px;
+    margin-bottom:15px;
+    color:#38bdf8;
+    letter-spacing:2px;
+    text-shadow:0 0 20px rgba(56,189,248,.4);
+}
+
+/* ===========================
+       PROFILE IMAGE
+=========================== */
+
+img{
+    display:block;
+    margin:30px auto;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid #38bdf8;
+    box-shadow:
+    0 0 20px #38bdf8,
+    0 0 40px #38bdf8;
+    transition:.5s;
+}
+
+img:hover{
+
+    transform:scale(1.08);
+    box-shadow:
+    0 0 25px cyan,
+    0 0 60px cyan;
+
+}
+
+/* ===========================
+          SECTION
+=========================== */
+
+h2{
+
+    margin-top:40px;
+    margin-bottom:15px;
+    color:#38bdf8;
+    font-size:28px;
+    border-left:6px solid cyan;
+    padding-left:15px;
+
+}
+
+/* ===========================
+           PARAGRAPH
+=========================== */
+
+p{
+
+    font-size:18px;
+    color:#d6d6d6;
+
+}
+
+/* ===========================
+           LIST
+=========================== */
+
+ul{
+
+    list-style:none;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    margin-top:20px;
+
+}
+
+ul li{
+
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    padding:15px;
+    border-radius:15px;
+    transition:.4s;
+    font-size:17px;
+
+}
+
+ul li:hover{
+
+    background:#38bdf8;
+    color:#111;
+    transform:translateY(-8px);
+    cursor:pointer;
+
+}
+
+/* ===========================
+          HR LINE
+=========================== */
+
+hr{
+
+    border:none;
+    height:2px;
+    margin:40px 0;
+    background:linear-gradient(to right,transparent,#38bdf8,transparent);
+
+}
+
+/* ===========================
+       CONTACT SECTION
+=========================== */
+
+strong{
+
+    color:#fff;
+
+}
+
+a{
+
+    color:#38bdf8;
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    color:white;
+
+}
+
+/* ===========================
+         CARD EFFECT
+=========================== */
+
+h2,
+p,
+ul{
+
+    background:rgba(255,255,255,.03);
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+/* ===========================
+       ANIMATION
+=========================== */
+
+h1,
+img,
+h2,
+p,
+ul{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+       SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#38bdf8;
+    border-radius:10px;
+
+}
+
+/* ===========================
+      MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+body{
+
+padding:20px;
+
+}
+
+h1{
+
+font-size:38px;
+
+}
+
+img{
+
+width:180px;
+height:180px;
+
+}
+
+h2{
+
+font-size:22px;
+
+}
+
+p{
+
+font-size:16px;
+
+}
+
+ul{
+
+grid-template-columns:1fr;
+
+}
+
+}
